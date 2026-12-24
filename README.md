@@ -64,6 +64,14 @@ The expected depth and undercut follow from R(100) = 0.797 µm/min [1, Table 4.1
 - **Thin walls need at least 5 grid cells**, otherwise they thin or etch wrongly.
 - **Some rates are assumptions**, for example EDP rates between the main planes. The page marks each of them.
 
+## Planned
+
+- **Version number from a version log**, so that every change to the page can be traced.
+- **Bug reports with a bug code**, so that a reported error can be found again.
+- **A feedback button** on the page.
+
+Until then, please use the [issues](https://github.com/SalmonQuoc/origami-koh-etch-viewer/issues).
+
 ## Folders
 
 | Path | Content |
