@@ -24,7 +24,7 @@ State on 2026-11-24: repository commit 3b036a8, site version 2.0 (package.json),
 - Perpendicular flat arrow points outward (away from the wafer centre); both flat arrows can be hidden.
 - All show/hide and colour options live in the 👁 Show tab, not in the panels.
 - Rust/WebAssembly engine with TypeScript UI, still built into one HTML file, same look.
-- The page does not show the author's e-mail address; contact through GitHub issues. The repository has no licence yet.
+- The page does not show the author's e-mail address; contact through GitHub issues. The repository is under BSD 3-Clause (since 2026-12-24).
 - No AI-usage statement is needed in coursework; the page itself has an author note on AI assistance.
 
 ## 3. Accuracy status (tools/check-log-2026-11-22.md)
@@ -50,6 +50,5 @@ Engine speed after eb5e475: 1.2 to 2.6 times faster.
 
 ## 5. Ideas not yet done
 
-- Licence for the repository (author's choice).
 - Close the remaining {100} undercut gap (mask-edge boundary treatment).
 - Merge finder cavities; more etchants (TMAH) with sourced rate tables.

@@ -27,6 +27,10 @@ Commit `index.html` together with the source change: GitHub Pages serves that fi
 - Data goes in `data/` (see `docs/DATA.md`), not in the code.
 - If you change the etch scheme, change the Rust kernel and the JavaScript reference together and keep `tests/engine-parity.test.mjs` passing (see `docs/ARCHITECTURE.md`).
 
+## Licence
+
+The project is under the [BSD 3-Clause licence](LICENSE); contributions are accepted under the same licence. Do not add scans, figures or files from books, papers or lecture notes: cite them instead.
+
 ## Reporting an error
 
 Open an issue with the scene, the settings (or an exported preset) and the source you compared with.

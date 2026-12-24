@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this viewer in teaching or research, please cite it as below."
+type: software
+title: "Origami 3D viewer: KOH and EDP etching of silicon"
+version: 2.0.0
+authors:
+  - family-names: Nguyen
+    given-names: Huu Quoc Anh
+    affiliation: "University of Science and Technology of Hanoi; exchange student at National Tsing Hua University"
+date-released: 2026-11-21
+license: BSD-3-Clause
+url: "https://salmonquoc.github.io/origami-koh-etch-viewer/"
+repository-code: "https://github.com/SalmonQuoc/origami-koh-etch-viewer"
+keywords: [MEMS, silicon, bulk micromachining, anisotropic etching, KOH, level-set method, WebAssembly, teaching]

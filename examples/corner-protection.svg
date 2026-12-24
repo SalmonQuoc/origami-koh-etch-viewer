@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-359.2 -208.2 718.4 416.4" width="0.7184mm" height="0.4164mm">
+  <title>Etch simulator mask</title>
+  <desc>Origami 3D Viewer, Etch simulator mask, (100) wafer · x along [1̅10] · primary flat below. Units: 1 = 1 µm; y of the wafer frame points up (SVG y = −y). Purple: mask, white: opening; shapes are painted in order.</desc>
+  <rect class="bg" x="-359.2" y="-208.2" width="718.4" height="416.4" fill="#b9a8d9"/>
+  <path class="open" data-op="open" fill="#ffffff" stroke="#222222" stroke-width="0.898" d="M-322 171 L322 171 L322 -171 L-322 -171 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M-181.1091 43.8909 L-91.1091 43.8909 L-91.1091 -46.1091 L-181.1091 -46.1091 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M-180.8838 -31.8151 L-166.7416 -45.9573 L-231.7954 -111.0111 L-245.9376 -96.8689 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M-40.183 108.7813 L-26.0408 94.6391 L-91.0946 29.5853 L-105.2368 43.7275 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M-105.6411 -45.7505 L-91.4989 -31.6083 L-26.4451 -96.6621 L-40.5873 -110.8043 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M-246.262 94.6391 L-232.1198 108.7813 L-167.066 43.7275 L-181.2082 29.5853 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M144.3394 144.3293 L164.3394 144.3293 L164.3394 52.3293 L144.3394 52.3293 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M100.2085 9.449 L100.2085 -10.551 L8.2085 -10.551 L8.2085 9.449 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M153.8909 62.5305 L217.5305 -1.1091 L153.8909 -64.7487 L90.2513 -1.1091 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M144.0173 -54.4801 L164.0173 -54.4801 L164.0173 -146.4801 L144.0173 -146.4801 Z"/>
+  <path class="mask" data-op="mask" fill="#b9a8d9" stroke="#222222" stroke-width="0.898" stroke-dasharray="3.592 2.694" d="M299.2454 9.1833 L299.2454 -10.8167 L207.2454 -10.8167 L207.2454 9.1833 Z"/>
+  <rect class="domain" x="-305" y="-155" width="610" height="310" fill="none" stroke="#b5481d" stroke-width="0.898" stroke-dasharray="5.388 3.592"/>
+  <line class="skip" x1="-322" y1="189.6" x2="322" y2="189.6" stroke="#b5481d" stroke-width="2.694"/>
+</svg>

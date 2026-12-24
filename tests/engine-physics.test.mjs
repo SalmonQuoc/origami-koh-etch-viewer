@@ -20,7 +20,7 @@ test("(100) pit with <110> edges: no undercut below the mask ({111} walls)", () 
 });
 
 test("square at 45° on (100): vertical {100} walls undercut sideways at about R(100)·t", () => {
-  // 100 µm window at 45°, 40 min, dx 2 µm: 26.5 µm at 20 µm depth against 31.9 µm (lags by about 2.5 cells at dx 2; README, Known limits)
+  // 100 µm window at 45°, 40 min, dx 2 µm: 26.5 µm at 20 µm depth against 31.9 µm (lags by about 2.5 cells at dx 2; docs/VALIDATION.md, Known limits)
   const s2 = Math.SQRT1_2, W = 100, sq = [[W/2*Math.SQRT2, 0], [0, W/2*Math.SQRT2], [-W/2*Math.SQRT2, 0], [0, -W/2*Math.SQRT2]], dx = 2, t = 40;
   const S = E.create({ frame: F100, rates: PAL30, shapes: [{ pts: sq, op: "open" }], X0: -130, X1: 130, Y0: -130, Y1: 130, depth: 50, dx });
   E.step(S, t, 1e9);
@@ -31,7 +31,7 @@ test("square at 45° on (100): vertical {100} walls undercut sideways at about R
 });
 
 test("(100) square pit: the {111} side walls stand at 54.74° within 1° (dx 4 µm)", () => {
-  // fit of the wall position against depth along y = 0, between 20 % and 80 % of the depth (README: 54.73° at dx 4, 54.69° at dx 2)
+  // fit of the wall position against depth along y = 0, between 20 % and 80 % of the depth (docs/VALIDATION.md: 54.73° at dx 4, 54.69° at dx 2)
   const [, cfg, t] = CASES[1], S = E.create(cfg); E.step(S, t, 1e9);
   const { Nx, Ny, Nz, dx, NXY } = S, phi = S.phi, j = Math.floor(Ny/2);
   const edge = k => { for (let i = Math.floor(Nx/2); i < Nx - 1; i++) { const a = phi[k*NXY + j*Nx + i], b = phi[k*NXY + j*Nx + i + 1]; if (a <= 0 && b > 0) return (i + 0.5 + a/(a - b))*dx + cfg.X0; } return null; };

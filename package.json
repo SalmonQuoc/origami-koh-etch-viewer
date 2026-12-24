@@ -3,6 +3,9 @@
   "version": "2.0.0",
   "private": true,
   "description": "Origami 3D viewer: {111} octahedron, etched pit, KOH/EDP level-set etch simulator (Rust/WebAssembly kernel), corner lab and orientation finder, built into one HTML file",
+  "license": "BSD-3-Clause",
+  "repository": "github:SalmonQuoc/origami-koh-etch-viewer",
+  "homepage": "https://salmonquoc.github.io/origami-koh-etch-viewer/",
   "type": "module",
   "scripts": {
     "build:wasm": "cargo build --manifest-path engine/Cargo.toml --release --target wasm32-unknown-unknown && node -e \"require('fs').copyFileSync('engine/target/wasm32-unknown-unknown/release/etch_core.wasm','engine/etch_core.wasm')\"",
